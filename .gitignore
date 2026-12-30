@@ -3,3 +3,7 @@ venv/
 __pycache__/
 data/
 *.pth
+
+.idea/
+.venv/
+line.jpg
